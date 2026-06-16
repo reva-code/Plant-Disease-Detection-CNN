@@ -1,0 +1,26 @@
+# Dataset (too large for git)
+*.zip
+*.csv
+plantvillage-dataset/
+filtered_plantvillage/
+
+# Trained model files
+*.keras
+*.h5
+*.pkl
+
+# Kaggle credentials
+kaggle.json
+kaggle-*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
